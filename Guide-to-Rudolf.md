@@ -1,9 +1,3 @@
-# Welcome to the Rudolf wiki!
-
-This project is an open-sourced logic software developed by the UBC Department of Philosophy. Its main goal is to be able to provide a platform for undergraduate students to practice their knowledge of SL Trees.
-
-This wiki was last updated on June 9, 2020.
-
 ## User Interface
 <img width="857" alt="Screen Shot 2020-06-09 at 12 57 14 PM" src="https://user-images.githubusercontent.com/34122775/84193733-c22c2500-aa50-11ea-9569-31aaf94c8349.png">
 
