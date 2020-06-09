@@ -5,7 +5,10 @@ This project is an open-sourced logic software developed by the UBC Department o
 This wiki was last updated on June 9, 2020.
 
 ## User Interface
-<img width="635" alt="Screen Shot 2020-05-25 at 10 29 39 PM" src="https://user-images.githubusercontent.com/34122775/82863689-a4e74a80-9ed7-11ea-8cb0-d24e3a02e6a3.png">
+<img width="857" alt="Screen Shot 2020-06-09 at 12 57 14 PM" src="https://user-images.githubusercontent.com/34122775/84193733-c22c2500-aa50-11ea-9569-31aaf94c8349.png">
+
+
+
 
 _Figure 1. Application's interface (as of May 2020)._
 
