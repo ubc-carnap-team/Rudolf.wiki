@@ -4,7 +4,7 @@
 
 
 
-_Figure 1. Application's interface (as of May 2020)._
+_Figure 1. Application's interface (as of June 2020)._
 
 ## Nodes vs. Formulas
 1. **Nodes**:
